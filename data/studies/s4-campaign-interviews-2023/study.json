@@ -1,0 +1,26 @@
+{
+  "id": "s4-campaign-interviews-2023",
+  "invented": true,
+  "title": "Parents' voices on informed consent in school vaccination",
+  "organisation": "Parents' Choice Network, a campaign group (fictional)",
+  "date": "2023-10",
+  "method": "Short phone interviews",
+  "sample_size": 3,
+  "population": "Parents of school-age children",
+  "recruitment": "Campaign mailing list",
+  "purpose": "Gathering testimony to support a campaign for more risk information before school vaccinations",
+  "context": "Run by an organisation with a stated position.",
+  "source": "Invented for testing",
+  "licence": "Invented for testing",
+  "quality_notes": [
+    "Commissioned to support a campaign; the interviewer states the campaign's position at the start of each interview.",
+    "Many questions are leading (e.g. 'Many parents tell us they're frightened... Is that how you feel?').",
+    "All three children were in fact vaccinated, two at school and one at the GP.",
+    "Very small sample from a campaign mailing list."
+  ],
+  "participants": [
+    {"id": "s4-pa", "label": "Parent A", "notes": "Refused in the first year, vaccinated since"},
+    {"id": "s4-pb", "label": "Parent B", "notes": "Son with a minor heart condition; vaccinated at the GP instead of school"},
+    {"id": "s4-pc", "label": "Parent C", "notes": "Works shifts; children vaccinated at school"}
+  ]
+}

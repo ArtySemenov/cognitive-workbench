@@ -1,0 +1,192 @@
+{
+  "study_id": "s3-school-nurses-2022",
+  "transcript_id": "s3-fg1",
+  "participant_ids": [
+    "s3-n1",
+    "s3-n2",
+    "s3-n3",
+    "s3-n4",
+    "s3-n5"
+  ],
+  "turns": [
+    {
+      "id": "s3-fg1-t001",
+      "speaker": "interviewer",
+      "text": "Thanks all for coming. To start, how has the flu programme gone in schools this year compared with before the pandemic?"
+    },
+    {
+      "id": "s3-fg1-t002",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "Busier, and more questions. Before COVID most parents signed the form and that was it. Now we get a lot more \"what's in it\", \"is it the same technology as the COVID one\"."
+    },
+    {
+      "id": "s3-fg1-t003",
+      "speaker": "participant",
+      "participant_id": "s3-n2",
+      "text": "I'd agree with more questions. I wouldn't say worse though. Questions are good. It means they're reading the letter."
+    },
+    {
+      "id": "s3-fg1-t004",
+      "speaker": "participant",
+      "participant_id": "s3-n3",
+      "text": "Our uptake dropped in the secondary schools but held up in primary. Primary parents seem to just sign it."
+    },
+    {
+      "id": "s3-fg1-t005",
+      "speaker": "interviewer",
+      "text": "When you say more questions, what kinds of things are parents asking?"
+    },
+    {
+      "id": "s3-fg1-t006",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "Gelatine is the big one in some of my schools. We now put the injection option on the form, which helps, but the injection days are separate so it's a second visit."
+    },
+    {
+      "id": "s3-fg1-t007",
+      "speaker": "participant",
+      "participant_id": "s3-n4",
+      "text": "In my area it's mostly \"will it give them flu\". We explain it can't, it's weakened, but you do get the odd child with a runny nose afterwards and then the parent thinks we were lying."
+    },
+    {
+      "id": "s3-fg1-t008",
+      "speaker": "participant",
+      "participant_id": "s3-n5",
+      "text": "And side effects. I'd say a lot of parents are scared of it now, honestly. After COVID the trust just isn't there in the same way."
+    },
+    {
+      "id": "s3-fg1-t009",
+      "speaker": "participant",
+      "participant_id": "s3-n2",
+      "text": "I'm not sure I'd say scared. Most of the ones I speak to aren't scared, they've just forgotten the form or the child was off. The ones who are actually against it are a really small number, they're just loud."
+    },
+    {
+      "id": "s3-fg1-t010",
+      "speaker": "interviewer",
+      "text": "That's an interesting difference. How do you know which it is, forgotten or against?"
+    },
+    {
+      "id": "s3-fg1-t011",
+      "speaker": "participant",
+      "participant_id": "s3-n2",
+      "text": "We ring the \"no response\" ones when we have time. Nine times out of ten it's \"oh I meant to sign that\". We don't have time to ring everyone though."
+    },
+    {
+      "id": "s3-fg1-t012",
+      "speaker": "participant",
+      "participant_id": "s3-n3",
+      "text": "Same. The consent form return is our biggest problem, not refusals. Paper forms in book bags just don't come back. We've gone electronic in two schools and the return rate went up a lot."
+    },
+    {
+      "id": "s3-fg1-t013",
+      "speaker": "participant",
+      "participant_id": "s3-n4",
+      "text": "The electronic form helped us too, but you lose the families who don't have email or don't read English well. They used to bring the paper one in and ask the teacher."
+    },
+    {
+      "id": "s3-fg1-t014",
+      "speaker": "interviewer",
+      "text": "Let's talk about those families. Who is hardest to reach?"
+    },
+    {
+      "id": "s3-fg1-t015",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "Families with English as a second language, and families who move around a lot. Not because they're against it, they just don't get the information in a way that works for them."
+    },
+    {
+      "id": "s3-fg1-t016",
+      "speaker": "participant",
+      "participant_id": "s3-n5",
+      "text": "Some of the Eastern European parents I see are wary of anything given at school without them there. In their country it was done at the doctor's with the parent present."
+    },
+    {
+      "id": "s3-fg1-t017",
+      "speaker": "participant",
+      "participant_id": "s3-n4",
+      "text": "That's similar to what I hear from some British parents too, actually. \"I want to be there.\" We tell them they can come to a community clinic instead, but that's a working day lost."
+    },
+    {
+      "id": "s3-fg1-t018",
+      "speaker": "interviewer",
+      "text": "What do parents tend to trust when they're unsure?"
+    },
+    {
+      "id": "s3-fg1-t019",
+      "speaker": "participant",
+      "participant_id": "s3-n2",
+      "text": "Us, honestly, if they get to speak to us. The phone call fixes most things. It's the form on its own that doesn't."
+    },
+    {
+      "id": "s3-fg1-t020",
+      "speaker": "participant",
+      "participant_id": "s3-n3",
+      "text": "The GP. If the GP says yes, they do it. If the GP is vague, they don't."
+    },
+    {
+      "id": "s3-fg1-t021",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "Facebook, unfortunately, in some areas. A post goes round a school's parent group and our refusals that week go up. We had one in October about a child \"collapsing\" after the spray, which wasn't true, and we had eleven withdrawals at that school."
+    },
+    {
+      "id": "s3-fg1-t022",
+      "speaker": "interviewer",
+      "text": "Eleven at one school?"
+    },
+    {
+      "id": "s3-fg1-t023",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "Eleven withdrawals in two days. Some came back when the head teacher put a message out. Not all."
+    },
+    {
+      "id": "s3-fg1-t024",
+      "speaker": "interviewer",
+      "text": "Do you think parents are afraid to vaccinate their children, broadly?"
+    },
+    {
+      "id": "s3-fg1-t025",
+      "speaker": "participant",
+      "participant_id": "s3-n5",
+      "text": "Yes, more than before. I think the COVID vaccine debate made people nervous about all vaccines for children."
+    },
+    {
+      "id": "s3-fg1-t026",
+      "speaker": "participant",
+      "participant_id": "s3-n2",
+      "text": "I'd push back on that a bit. Afraid is the wrong word for most. Unsure, busy, not reached. The really afraid ones are a handful and they were there before COVID too."
+    },
+    {
+      "id": "s3-fg1-t027",
+      "speaker": "participant",
+      "participant_id": "s3-n3",
+      "text": "I'd say somewhere between. Some fear, a lot of admin."
+    },
+    {
+      "id": "s3-fg1-t028",
+      "speaker": "participant",
+      "participant_id": "s3-n4",
+      "text": "The fear I see is usually about something specific. Gelatine, live virus, a story they read. If you answer the specific thing, they're usually fine."
+    },
+    {
+      "id": "s3-fg1-t029",
+      "speaker": "interviewer",
+      "text": "Anything else you'd want people designing the programme to hear?"
+    },
+    {
+      "id": "s3-fg1-t030",
+      "speaker": "participant",
+      "participant_id": "s3-n3",
+      "text": "Give us time to make phone calls. It's the single thing that works and it's the first thing that gets cut."
+    },
+    {
+      "id": "s3-fg1-t031",
+      "speaker": "participant",
+      "participant_id": "s3-n1",
+      "text": "And put the alternatives on the letter in plain language. Half the gelatine refusals would be injections if parents knew."
+    }
+  ],
+  "has_timestamps": false
+}

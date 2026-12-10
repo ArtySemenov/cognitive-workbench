@@ -1,0 +1,18 @@
+# Dependencies and builds
+.venv/
+__pycache__/
+node_modules/
+prototype/dist/
+results/
+
+# Original study files. Study 2 is confidential customer data (never commit);
+# study 1's raw transcripts are published by Newcastle University and aren't redistributed here.
+studies/
+
+# Local settings
+.claude/settings.local.json
+.env
+*.local
+.DS_Store
+Thumbs.db
+

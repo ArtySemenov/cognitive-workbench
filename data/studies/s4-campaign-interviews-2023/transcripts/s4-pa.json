@@ -1,0 +1,76 @@
+{
+  "study_id": "s4-campaign-interviews-2023",
+  "transcript_id": "s4-pa",
+  "participant_ids": [
+    "s4-pa"
+  ],
+  "turns": [
+    {
+      "id": "s4-pa-t001",
+      "speaker": "interviewer",
+      "text": "Thanks for talking to us. As you know, we're campaigning for parents to be given the full facts before any vaccine is given at school. Many parents tell us they're frightened of the side effects of the flu spray. Is that how you feel?"
+    },
+    {
+      "id": "s4-pa-t002",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "Yeah, I suppose so. You do worry, don't you."
+    },
+    {
+      "id": "s4-pa-t003",
+      "speaker": "interviewer",
+      "text": "And would you agree that parents aren't told enough about the risks?"
+    },
+    {
+      "id": "s4-pa-t004",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "I'd agree with that, yeah. The letter's quite short."
+    },
+    {
+      "id": "s4-pa-t005",
+      "speaker": "interviewer",
+      "text": "Did that fear stop you from letting your daughter have it?"
+    },
+    {
+      "id": "s4-pa-t006",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "Well, the first year, yes. I said no."
+    },
+    {
+      "id": "s4-pa-t007",
+      "speaker": "interviewer",
+      "text": "Can you tell me more about why?"
+    },
+    {
+      "id": "s4-pa-t008",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "I'd heard stuff. My neighbour said it made her boy really ill. So I said no that year."
+    },
+    {
+      "id": "s4-pa-t009",
+      "speaker": "interviewer",
+      "text": "And now?"
+    },
+    {
+      "id": "s4-pa-t010",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "Honestly, once I read the leaflet properly and spoke to the school nurse, I wasn't worried at all. She's had it the last two years. I think I was just going on what I'd heard."
+    },
+    {
+      "id": "s4-pa-t011",
+      "speaker": "interviewer",
+      "text": "But you'd still say parents should be warned more about side effects?"
+    },
+    {
+      "id": "s4-pa-t012",
+      "speaker": "participant",
+      "participant_id": "s4-pa",
+      "text": "I mean, more information is always good. I'm not frightened of it now though, no."
+    }
+  ],
+  "has_timestamps": false
+}

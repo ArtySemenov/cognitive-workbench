@@ -1,0 +1,32 @@
+{
+  "study_id": "s2-school-spray-survey-2019",
+  "transcript_id": "s2-r01",
+  "participant_ids": [
+    "s2-r01"
+  ],
+  "turns": [
+    {
+      "id": "s2-r01-t001",
+      "speaker": "interviewer",
+      "text": "Did your child have the flu nasal spray at school this year? Why or why not?"
+    },
+    {
+      "id": "s2-r01-t002",
+      "speaker": "participant",
+      "participant_id": "s2-r01",
+      "text": "Yes. It's free, it's done at school, I don't have to take time off. Easiest vaccine we've ever had."
+    },
+    {
+      "id": "s2-r01-t003",
+      "speaker": "interviewer",
+      "text": "Is there anything that worries you about the school flu programme?"
+    },
+    {
+      "id": "s2-r01-t004",
+      "speaker": "participant",
+      "participant_id": "s2-r01",
+      "text": "Not really. Would be nice to get a text to say it had been done."
+    }
+  ],
+  "has_timestamps": false
+}

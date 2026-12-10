@@ -1,0 +1,34 @@
+{
+  "id": "s2-school-spray-survey-2019",
+  "invented": true,
+  "title": "Parents' experience of the school flu nasal spray programme",
+  "organisation": "Northfield Borough Council public health team (fictional)",
+  "date": "2019-12",
+  "method": "Online survey, two open-text questions",
+  "sample_size": 24,
+  "population": "Parents of primary-school children in one borough",
+  "recruitment": "Link in school newsletters; self-selected",
+  "purpose": "Service evaluation of the school flu programme after low uptake in some schools",
+  "context": "Before COVID-19.",
+  "source": "Invented for testing",
+  "licence": "Invented for testing",
+  "quality_notes": [
+    "Answers are short and cannot be followed up; no interviewer, so no leading questions but also no clarification.",
+    "Self-selected through school newsletters, so parents who don't read newsletters are missed.",
+    "Includes parents who declined, unlike study 1."
+  ],
+  "participants": [
+    {"id": "s2-r01", "label": "R01", "notes": ""}, {"id": "s2-r02", "label": "R02", "notes": "Son aged 5"},
+    {"id": "s2-r03", "label": "R03", "notes": "Muslim family"}, {"id": "s2-r04", "label": "R04", "notes": ""},
+    {"id": "s2-r05", "label": "R05", "notes": ""}, {"id": "s2-r06", "label": "R06", "notes": ""},
+    {"id": "s2-r07", "label": "R07", "notes": "Mother is a childminder"}, {"id": "s2-r08", "label": "R08", "notes": ""},
+    {"id": "s2-r09", "label": "R09", "notes": ""}, {"id": "s2-r10", "label": "R10", "notes": "Child has asthma"},
+    {"id": "s2-r11", "label": "R11", "notes": ""}, {"id": "s2-r12", "label": "R12", "notes": ""},
+    {"id": "s2-r13", "label": "R13", "notes": "Daughter aged 4"}, {"id": "s2-r14", "label": "R14", "notes": ""},
+    {"id": "s2-r15", "label": "R15", "notes": ""}, {"id": "s2-r16", "label": "R16", "notes": ""},
+    {"id": "s2-r17", "label": "R17", "notes": ""}, {"id": "s2-r18", "label": "R18", "notes": "Vegetarian family"},
+    {"id": "s2-r19", "label": "R19", "notes": ""}, {"id": "s2-r20", "label": "R20", "notes": ""},
+    {"id": "s2-r21", "label": "R21", "notes": ""}, {"id": "s2-r22", "label": "R22", "notes": "Works in a care home"},
+    {"id": "s2-r23", "label": "R23", "notes": ""}, {"id": "s2-r24", "label": "R24", "notes": ""}
+  ]
+}

@@ -1,0 +1,147 @@
+# INVENTED TEST DATA. Not real people or a real organisation.
+# Online survey with open-text answers. Each respondent answered two questions.
+# Format: "## <transcript id>" starts a respondent; "Q:" is the survey question; "<participant id>:" is their answer.
+
+## s2-r01
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r01: Yes. It's free, it's done at school, I don't have to take time off. Easiest vaccine we've ever had.
+Q: Is there anything that worries you about the school flu programme?
+s2-r01: Not really. Would be nice to get a text to say it had been done.
+
+## s2-r02
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r02: No. They have vaccination programmes at school and I've never really trusted them that much. I don't know who is giving it, I'm not there, and my son is only five. If it's done at the GP I can ask questions and hold his hand.
+Q: Is there anything that worries you about the school flu programme?
+s2-r02: Being honest it's the not being there. I'm not against the vaccine as such, I'd rather it was done somewhere I can be with him.
+
+## s2-r03
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r03: No. The nasal spray contains pork gelatine and as a Muslim family we can't accept that. Nobody told us there was an injection instead until after the school day had gone.
+Q: Is there anything that worries you about the school flu programme?
+s2-r03: That the letter doesn't mention the gelatine clearly or the alternative. We would have said yes to the injection.
+
+## s2-r04
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r04: Yes she had it. The form came home in her book bag and I signed it the same night.
+Q: Is there anything that worries you about the school flu programme?
+s2-r04: No.
+
+## s2-r05
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r05: Missed it. The consent form never made it out of his bag, I found it in January screwed up with a banana.
+Q: Is there anything that worries you about the school flu programme?
+s2-r05: Oh yes, I'm terrified. Of the state of his school bag. Seriously though no worries, just send it by email.
+
+## s2-r06
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r06: No. I'm scared of what's in it to be honest. My daughter had a temperature for three days after it last year and nobody could tell me if that was the spray or a bug. I'm not putting her through that again.
+Q: Is there anything that worries you about the school flu programme?
+s2-r06: The side effects and that nobody follows up afterwards.
+
+## s2-r07
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r07: Yes. Both of mine had it. My mum is a childminder and I don't want them passing anything to the little ones she looks after.
+Q: Is there anything that worries you about the school flu programme?
+s2-r07: None.
+
+## s2-r08
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r08: Yes, but I hesitated. A friend in my Facebook group said her son was really poorly after it. I asked the GP and she said it's very rare, so I went ahead.
+Q: Is there anything that worries you about the school flu programme?
+s2-r08: You hear things. I'd like more facts in the letter so you're not just relying on what people post.
+
+## s2-r09
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r09: No. I don't really see the point. Kids get flu and they get over it, I did. It's not like measles.
+Q: Is there anything that worries you about the school flu programme?
+s2-r09: Not worried, just don't think it's needed for healthy children.
+
+## s2-r10
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r10: Yes. He has asthma so we've always had it, it used to be at the GP and now it's at school which is easier.
+Q: Is there anything that worries you about the school flu programme?
+s2-r10: That he'll be off sick on the day and miss it. That happened once and the catch-up was at a clinic across town.
+
+## s2-r11
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r11: No. I'm scared of needles myself so I never get the flu jab, but my kids are different, they'd have had it, the form just came back too late.
+Q: Is there anything that worries you about the school flu programme?
+s2-r11: The deadline for the form was only three days.
+
+## s2-r12
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r12: Yes. Why wouldn't you.
+Q: Is there anything that worries you about the school flu programme?
+s2-r12: No.
+
+## s2-r13
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r13: No. Honestly I'm frightened of putting a live virus up my child's nose. I know they say it's weakened but it's still a live virus and she's only four.
+Q: Is there anything that worries you about the school flu programme?
+s2-r13: That it's live, and that they don't explain why some children get the injection instead.
+
+## s2-r14
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r14: Yes. The school nurse rang me when I ticked "not sure" and explained it all, she was lovely and answered everything.
+Q: Is there anything that worries you about the school flu programme?
+s2-r14: No, the phone call sorted it.
+
+## s2-r15
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r15: Yes. If they ever made it compulsory I'd be worried, I like having the choice, but as it is I'm happy for them to have it.
+Q: Is there anything that worries you about the school flu programme?
+s2-r15: No.
+
+## s2-r16
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r16: No. My partner and I disagree. I'd let her have it, he doesn't trust anything the government pushes, so we left it.
+Q: Is there anything that worries you about the school flu programme?
+s2-r16: That one parent can say no for both of us.
+
+## s2-r17
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r17: Yes. Easy.
+Q: Is there anything that worries you about the school flu programme?
+s2-r17: The form is long for what it is.
+
+## s2-r18
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r18: No, we are vegetarian and I found out about the gelatine. I'd have taken the injection but didn't know you could ask for it.
+Q: Is there anything that worries you about the school flu programme?
+s2-r18: Information about the ingredients and the alternative.
+
+## s2-r19
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r19: Yes. Our GP sent a text saying school would do it this year, so I watched for the form.
+Q: Is there anything that worries you about the school flu programme?
+s2-r19: No.
+
+## s2-r20
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r20: No. Too many vaccines too young. I'm not anti-vax, he's had his MMR and everything else, but flu every single year feels like a lot for a small body.
+Q: Is there anything that worries you about the school flu programme?
+s2-r20: The yearly thing. Nobody explains why it has to be every year.
+
+## s2-r21
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r21: Yes. Mine was nervous about it but the nurses made it a game, he came home proud of himself.
+Q: Is there anything that worries you about the school flu programme?
+s2-r21: Nothing.
+
+## s2-r22
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r22: Yes. I work in a care home so I'm all for it.
+Q: Is there anything that worries you about the school flu programme?
+s2-r22: No.
+
+## s2-r23
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r23: No. My eldest had a nosebleed after it two years ago, probably nothing to do with it, but I said no this time to be safe.
+Q: Is there anything that worries you about the school flu programme?
+s2-r23: I'd like to talk to someone rather than fill in a form.
+
+## s2-r24
+Q: Did your child have the flu nasal spray at school this year? Why or why not?
+s2-r24: Yes. My sister refuses to give it to her kids because she read it causes flu. I think she's wrong but it does make you wonder.
+Q: Is there anything that worries you about the school flu programme?
+s2-r24: Not really. Maybe more information to counter the rubbish online.

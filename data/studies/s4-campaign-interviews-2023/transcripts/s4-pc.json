@@ -1,0 +1,65 @@
+{
+  "study_id": "s4-campaign-interviews-2023",
+  "transcript_id": "s4-pc",
+  "participant_ids": [
+    "s4-pc"
+  ],
+  "turns": [
+    {
+      "id": "s4-pc-t001",
+      "speaker": "interviewer",
+      "text": "Thanks for speaking to us. We hear from a lot of worried parents. Are you worried about the long-term effects of giving children a vaccine every single year?"
+    },
+    {
+      "id": "s4-pc-t002",
+      "speaker": "participant",
+      "participant_id": "s4-pc",
+      "text": "Now you say it, yeah, that is a bit worrying. I hadn't thought about it."
+    },
+    {
+      "id": "s4-pc-t003",
+      "speaker": "interviewer",
+      "text": "Would you say most parents you know are worried too?"
+    },
+    {
+      "id": "s4-pc-t004",
+      "speaker": "participant",
+      "participant_id": "s4-pc",
+      "text": "Probably, yeah. Everyone worries about their kids."
+    },
+    {
+      "id": "s4-pc-t005",
+      "speaker": "interviewer",
+      "text": "Did your children have the flu spray this year?"
+    },
+    {
+      "id": "s4-pc-t006",
+      "speaker": "participant",
+      "participant_id": "s4-pc",
+      "text": "Yeah, both of them. It's just easier at school, I work shifts."
+    },
+    {
+      "id": "s4-pc-t007",
+      "speaker": "interviewer",
+      "text": "Even with the worries?"
+    },
+    {
+      "id": "s4-pc-t008",
+      "speaker": "participant",
+      "participant_id": "s4-pc",
+      "text": "I wasn't really worried before you asked, to be honest. It's just one of those things they do at school."
+    },
+    {
+      "id": "s4-pc-t009",
+      "speaker": "interviewer",
+      "text": "Would you sign a petition asking for more information on the risks?"
+    },
+    {
+      "id": "s4-pc-t010",
+      "speaker": "participant",
+      "participant_id": "s4-pc",
+      "text": "I'd sign it, yeah. More information can't hurt."
+    }
+  ],
+  "has_timestamps": false
+}

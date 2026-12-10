@@ -1,0 +1,35 @@
+{
+  "id": "s1-flu-parents-2020",
+  "invented": false,
+  "title": "Parents' views on the childhood flu vaccine",
+  "organisation": "Newcastle University",
+  "date": "2020-06",
+  "method": "Semi-structured interviews by video call, one interviewer",
+  "sample_size": 12,
+  "population": "Parents of preschool-age children in the North East of England (Newcastle, Whitley Bay, South Shields)",
+  "recruitment": "Participants had previously completed a survey (the interviewer refers to their survey answers). At least three mention working or studying at Newcastle University. Exact recruitment route to be confirmed.",
+  "purpose": "Academic research into parents' knowledge of flu and decisions about the childhood flu vaccine (nasal spray at GP for 2–3 year olds, school programme for older children).",
+  "context": "Interviews took place in June 2020, during the first COVID-19 lockdown. Several parents refer to the pandemic, homeschooling and a possible future COVID vaccine.",
+  "source": "Newcastle University open dataset: Interview Transcripts, https://outputs.ncl.ac.uk/articles/dataset/Interview_Transcripts/14242040",
+  "licence": "As published on the dataset page (not yet checked)",
+  "quality_notes": [
+    "All 12 parents describe themselves as pro-vaccine; none declined vaccination outright. The sample cannot speak for hesitant parents.",
+    "Several participants are unusually health-literate: one works in public health (P12), one is a researcher from a family of nurses (P11), one has a mother who is a nurse (P07), one's spouse is a research scientist (P09), one supports social-science researchers (P04).",
+    "No interview turns have timestamps, so clips cannot be located in recordings.",
+    "Two transcripts are cut off at the end (P03, P07)."
+  ],
+  "participants": [
+    {"id": "s1-p01", "label": "P01", "notes": "Parent of a 2-year-old and a 5-year-old; children are homeschooled, so no school nurse access."},
+    {"id": "s1-p02", "label": "P02", "notes": "Parent of one boy; key worker supporting vulnerable people."},
+    {"id": "s1-p03", "label": "P03", "notes": "Parent of a 3-year-old girl; moved to Whitley Bay the year before; role involves health messaging."},
+    {"id": "s1-p04", "label": "P04", "notes": "Parent of two boys; supports social-science researchers at a university."},
+    {"id": "s1-p05", "label": "P05", "notes": "Parent of two girls; works at the university; delayed MMR because of reservations."},
+    {"id": "s1-p06", "label": "P06", "notes": "Parent of a son with severe egg and milk allergies (past anaphylaxis) and a daughter; works at the university."},
+    {"id": "s1-p07", "label": "P07", "notes": "Parent of one boy, born very premature; mother is a nurse."},
+    {"id": "s1-p08", "label": "P08", "notes": "Parent of one boy (2½); child was below the eligible age for the flu vaccine; spouse works in medicinal chemistry."},
+    {"id": "s1-p09", "label": "P09", "notes": "Parent of four; spouse is a research scientist."},
+    {"id": "s1-p10", "label": "P10", "notes": "Parent of two girls; was finishing a dissertation; younger child missed her vaccination window."},
+    {"id": "s1-p11", "label": "P11", "notes": "Parent of two girls; researcher and student; mother is a school nurse; describes herself as very pro-vaccine but questioning."},
+    {"id": "s1-p12", "label": "P12", "notes": "Parent of two; works in public health in South Shields."}
+  ]
+}

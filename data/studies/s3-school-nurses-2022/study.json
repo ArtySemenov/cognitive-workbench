@@ -1,0 +1,27 @@
+{
+  "id": "s3-school-nurses-2022",
+  "invented": true,
+  "title": "School immunisation nurses on the flu programme after COVID-19",
+  "organisation": "Riverside Community Health school immunisation team (fictional)",
+  "date": "2022-03",
+  "method": "One focus group, one moderator",
+  "sample_size": 5,
+  "population": "School immunisation nurses",
+  "recruitment": "Internal, from one team",
+  "purpose": "Team learning review after a season of lower uptake",
+  "context": "After the COVID-19 vaccine rollout.",
+  "source": "Invented for testing",
+  "licence": "Invented for testing",
+  "quality_notes": [
+    "Participants are nurses, not parents. Everything they say about parents is second-hand and generalised.",
+    "The nurses disagree with each other about whether parents are afraid, which is useful evidence in itself.",
+    "Small, single team."
+  ],
+  "participants": [
+    {"id": "s3-n1", "label": "N1", "notes": "School nurse; schools with many Muslim families"},
+    {"id": "s3-n2", "label": "N2", "notes": "School nurse; rings parents who don't return forms"},
+    {"id": "s3-n3", "label": "N3", "notes": "School nurse; covers primary and secondary"},
+    {"id": "s3-n4", "label": "N4", "notes": "School nurse"},
+    {"id": "s3-n5", "label": "N5", "notes": "School nurse"}
+  ]
+}

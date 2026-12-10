@@ -1,0 +1,41 @@
+# INVENTED TEST DATA. Not real people or a real organisation.
+# Short phone interviews run by a campaign group. Deliberately weak: leading questions, a stated agenda.
+# Format: "## <transcript id>" starts a transcript; "Interviewer:" is the interviewer; "<participant id>:" is the parent.
+
+## s4-pa
+Interviewer: Thanks for talking to us. As you know, we're campaigning for parents to be given the full facts before any vaccine is given at school. Many parents tell us they're frightened of the side effects of the flu spray. Is that how you feel?
+s4-pa: Yeah, I suppose so. You do worry, don't you.
+Interviewer: And would you agree that parents aren't told enough about the risks?
+s4-pa: I'd agree with that, yeah. The letter's quite short.
+Interviewer: Did that fear stop you from letting your daughter have it?
+s4-pa: Well, the first year, yes. I said no.
+Interviewer: Can you tell me more about why?
+s4-pa: I'd heard stuff. My neighbour said it made her boy really ill. So I said no that year.
+Interviewer: And now?
+s4-pa: Honestly, once I read the leaflet properly and spoke to the school nurse, I wasn't worried at all. She's had it the last two years. I think I was just going on what I'd heard.
+Interviewer: But you'd still say parents should be warned more about side effects?
+s4-pa: I mean, more information is always good. I'm not frightened of it now though, no.
+
+## s4-pb
+Interviewer: Thanks for joining. We're gathering parents' experiences to support our campaign for informed consent in schools. Do you feel pressured by the school to say yes?
+s4-pb: A bit. The form makes it feel like saying no is the odd thing.
+Interviewer: Many parents feel the school programme is rushed and unsafe. Would you agree?
+s4-pb: I don't know about unsafe. Rushed, maybe. They do a whole year group in a morning.
+Interviewer: Did your son have the spray?
+s4-pb: No. I don't trust it being done at school, I want to be in the room. He's got a heart condition, a minor one, and I'd rather the GP who knows him did anything like that.
+Interviewer: So you're afraid of what could happen?
+s4-pb: Not afraid of the vaccine itself. I just want it done properly, by someone who knows his history. We booked him in at the GP instead and he had it there.
+Interviewer: So he did get vaccinated in the end?
+s4-pb: Yes, at the GP. I just didn't want the school doing it.
+
+## s4-pc
+Interviewer: Thanks for speaking to us. We hear from a lot of worried parents. Are you worried about the long-term effects of giving children a vaccine every single year?
+s4-pc: Now you say it, yeah, that is a bit worrying. I hadn't thought about it.
+Interviewer: Would you say most parents you know are worried too?
+s4-pc: Probably, yeah. Everyone worries about their kids.
+Interviewer: Did your children have the flu spray this year?
+s4-pc: Yeah, both of them. It's just easier at school, I work shifts.
+Interviewer: Even with the worries?
+s4-pc: I wasn't really worried before you asked, to be honest. It's just one of those things they do at school.
+Interviewer: Would you sign a petition asking for more information on the risks?
+s4-pc: I'd sign it, yeah. More information can't hurt.

@@ -1,0 +1,32 @@
+{
+  "study_id": "s2-school-spray-survey-2019",
+  "transcript_id": "s2-r06",
+  "participant_ids": [
+    "s2-r06"
+  ],
+  "turns": [
+    {
+      "id": "s2-r06-t001",
+      "speaker": "interviewer",
+      "text": "Did your child have the flu nasal spray at school this year? Why or why not?"
+    },
+    {
+      "id": "s2-r06-t002",
+      "speaker": "participant",
+      "participant_id": "s2-r06",
+      "text": "No. I'm scared of what's in it to be honest. My daughter had a temperature for three days after it last year and nobody could tell me if that was the spray or a bug. I'm not putting her through that again."
+    },
+    {
+      "id": "s2-r06-t003",
+      "speaker": "interviewer",
+      "text": "Is there anything that worries you about the school flu programme?"
+    },
+    {
+      "id": "s2-r06-t004",
+      "speaker": "participant",
+      "participant_id": "s2-r06",
+      "text": "The side effects and that nobody follows up afterwards."
+    }
+  ],
+  "has_timestamps": false
+}

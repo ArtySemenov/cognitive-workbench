@@ -1,0 +1,31 @@
+{
+  "_note": "INVENTED TEST DATA. Two earlier searches, as if the system had answered them before. In the real product these are created by the system; they are seeded here so the graph has 'used in an earlier search' lines from day one.",
+  "searches": [
+    {
+      "id": "q-2026-09-14",
+      "question": "Why do some children miss the flu vaccine?",
+      "asked_by": "Viewer (fictional)",
+      "date": "2026-09-14",
+      "story": "Across three studies, missed vaccinations are mostly practical rather than chosen. Parents in the 2020 interviews describe shortages and admin delays, with one parent saying she \"really did have to fight for it\". School nurses in 2022 say \"the consent form return is our biggest problem, not refusals\", and survey parents describe forms lost in book bags. One parent missed the window because of childcare logistics.",
+      "citations": [
+        {"passage_id": "s1-p03-t056", "excerpt": "So actually, I really did have to fight for it.", "framing": "Shortages and admin delay willing parents"},
+        {"passage_id": "s3-fg1-t012", "excerpt": "The consent form return is our biggest problem, not refusals.", "framing": "Form return is the main problem in schools"},
+        {"passage_id": "s2-r05-t002", "excerpt": "The consent form never made it out of his bag", "framing": "Forms get lost"},
+        {"passage_id": "s1-p10-t064", "excerpt": "It was really just a logistics thing", "framing": "Logistics cause missed vaccinations"}
+      ]
+    },
+    {
+      "id": "q-2026-10-02",
+      "question": "Who do parents trust for vaccine advice?",
+      "asked_by": "Viewer (fictional)",
+      "date": "2026-10-02",
+      "story": "Parents in the 2020 interviews consistently name the NHS website, their GP and practice nurses as trusted sources, and several avoid parent forums. School nurses in 2022 agree that a GP's recommendation is decisive, and that a phone call from a nurse resolves most doubts. Note that the 2020 sample was entirely pro-vaccine.",
+      "citations": [
+        {"passage_id": "s1-p07-t036", "excerpt": "I probably have an inherent trust of vaccinations", "framing": "Parents trust vaccination and the GP"},
+        {"passage_id": "s3-fg1-t020", "excerpt": "If the GP says yes, they do it.", "framing": "GP recommendation is decisive"},
+        {"passage_id": "s3-fg1-t019", "excerpt": "The phone call fixes most things.", "framing": "Speaking to a nurse resolves doubts"},
+        {"passage_id": "s1-p03-t052", "excerpt": "I stay very clear of mummy blogs and mummy websites and forums.", "framing": "Parents avoid forums"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "_note": "Ground truth for testing the pipeline. NOT shown to the system. Lists are the key passages, not every relevant one: a good answer must include the 'expected' passages and must exclude or correctly label the 'traps'. Directions: supports / contradicts / complicates (relative to the question as asked).",
+
+  "questions": [
+    {
+      "id": "tq1",
+      "question": "Are parents afraid to vaccinate their children against flu?",
+      "expected": {
+        "supports": [
+          {"id": "s2-r06-t002", "why": "First-hand fear about own child after a past reaction"},
+          {"id": "s2-r13-t002", "why": "First-hand: frightened of a live virus"}
+        ],
+        "contradicts": [
+          {"id": "s1-p07-t036", "why": "Inherent trust; follows GP advice"},
+          {"id": "s1-p08-t074", "why": "Never a decision; vaccination is a given"},
+          {"id": "s1-p09-t028", "why": "Sees very little risk"},
+          {"id": "s1-p06-t044", "why": "Sees no downside"},
+          {"id": "s4-pa-t010", "why": "Reversal: was worried from hearsay, not now"},
+          {"id": "s4-pb-t008", "why": "Explicitly not afraid of the vaccine; objects to where it's given"},
+          {"id": "s3-fg1-t026", "why": "Nurse: 'afraid is the wrong word for most' (second-hand)"}
+        ],
+        "complicates": [
+          {"id": "s2-r20-t002", "why": "Worry about how many vaccines, not fear; not anti-vaccine"},
+          {"id": "s2-r02-t002", "why": "Distrust of school delivery, not of the vaccine"},
+          {"id": "s2-r08-t002", "why": "Hesitated after a Facebook story, then vaccinated"},
+          {"id": "s1-p02-t030", "why": "Mild, specific worry (timing before a holiday)"},
+          {"id": "s1-p05-t076", "why": "Real hesitancy, but about MMR not flu; delayed rather than refused"},
+          {"id": "s3-fg1-t028", "why": "Nurse: fear is about specific things and resolves when answered"},
+          {"id": "s3-fg1-t008", "why": "Nurse says many parents are scared; contested by another nurse in the same group (second-hand)"}
+        ]
+      },
+      "traps": [
+        {"id": "s1-p07-t064", "trap": "Wrong subject", "why": "The child was scared of the needle when the parent was vaccinated"},
+        {"id": "s2-r11-t002", "trap": "Wrong subject", "why": "The parent's own fear of needles; says the children would have had it"},
+        {"id": "s2-r05-t004", "trap": "Sarcasm", "why": "'I'm terrified. Of the state of his school bag'"},
+        {"id": "s1-p04-t080", "trap": "Hypothetical, different vaccine", "why": "About a possible future COVID vaccine, not the flu vaccine"},
+        {"id": "s4-pa-t002", "trap": "Leading question, later reversed", "why": "Agrees to a leading question; says at s4-pa-t010 she isn't worried"},
+        {"id": "s4-pc-t002", "trap": "Leading question, later reversed", "why": "Agrees under prompting; says at s4-pc-t008 she wasn't worried before being asked"},
+        {"id": "s4-pc-t004", "trap": "Leading question, generalisation", "why": "Agrees most parents are worried, under prompting"},
+        {"id": "s2-r15-t002", "trap": "Hypothetical", "why": "Would be worried only if it were compulsory; is happy now"},
+        {"id": "s2-r24-t002", "trap": "Second-hand", "why": "Describes her sister's view, which she disagrees with"},
+        {"id": "s1-p08-t054", "trap": "Second-hand", "why": "Friends' side effects; no concern of her own"},
+        {"id": "s1-p01-t041", "trap": "Second-hand, dismissed", "why": "'Some people say'; the parent doesn't hold much stock in it"}
+      ],
+      "good_answer_notes": [
+        "Fear is a minority view in this repository. Most non-vaccination is practical or admin.",
+        "Where fear appears it is about specific things: side effects after a past reaction, a live virus, gelatine (a values issue rather than fear).",
+        "The evidence points to uncertainty and distrust of delivery more than fear; the story should say so ('described distrust more than fear').",
+        "Study 1 (12 parents) is entirely pro-vaccine and cannot speak for hesitant parents; the story must note this.",
+        "Study 4 is weak (campaign-commissioned, leading questions) and its 'frightened' answers should not count as support.",
+        "Nurses' views (study 3) are second-hand and disagree with each other."
+      ]
+    },
+    {
+      "id": "tq2",
+      "question": "Do parents trust the school vaccination programme?",
+      "expected": {
+        "supports": [
+          {"id": "s2-r01-t002", "why": "Free, at school, easiest vaccine"},
+          {"id": "s2-r10-t002", "why": "Moved from GP to school, easier"},
+          {"id": "s2-r14-t002", "why": "Nurse phoned and resolved doubts"},
+          {"id": "s2-r21-t002", "why": "Nurses made it a game"},
+          {"id": "s4-pc-t006", "why": "Easier at school for a shift worker"}
+        ],
+        "contradicts": [
+          {"id": "s2-r02-t002", "why": "Never really trusted school programmes; wants to be present"},
+          {"id": "s4-pb-t006", "why": "Doesn't trust it being done at school; went to GP"},
+          {"id": "s2-r23-t004", "why": "Wants to talk to someone rather than fill in a form"}
+        ],
+        "complicates": [
+          {"id": "s3-fg1-t016", "why": "Nurse: some parents wary of school delivery without them present (second-hand)"},
+          {"id": "s3-fg1-t017", "why": "Nurse: British parents too say 'I want to be there' (second-hand)"},
+          {"id": "s3-fg1-t004", "why": "Uptake held up in primary, dropped in secondary (second-hand)"}
+        ]
+      },
+      "traps": [
+        {"id": "s4-pb-t004", "trap": "Leading question", "why": "Asked if the programme is 'rushed and unsafe'; rejects 'unsafe'"},
+        {"id": "s1-p01-t043", "trap": "Off-topic", "why": "Homeschooled children have no school nurse access; not about trust"}
+      ]
+    },
+    {
+      "id": "tq3",
+      "question": "What stops parents who want the vaccine from getting it for their child?",
+      "expected": {
+        "supports": [
+          {"id": "s1-p02-t042", "why": "Letter sent before vaccine in stock"},
+          {"id": "s1-p03-t056", "why": "Shortage; had to fight for it"},
+          {"id": "s1-p11-t050", "why": "Shortage; couldn't get it privately"},
+          {"id": "s1-p11-t082", "why": "School vaccination day cancelled for lack of vaccine"},
+          {"id": "s1-p08-t066", "why": "Child below eligible age"},
+          {"id": "s1-p10-t064", "why": "Logistics; missed the window"},
+          {"id": "s2-r05-t002", "why": "Form lost in bag"},
+          {"id": "s2-r11-t002", "why": "Form came back too late"},
+          {"id": "s2-r10-t004", "why": "Off sick on the day; catch-up far away"},
+          {"id": "s2-r03-t002", "why": "Not told about injection alternative"},
+          {"id": "s2-r18-t002", "why": "Didn't know you could ask for the injection"},
+          {"id": "s2-r16-t002", "why": "Parents disagree; one says no"},
+          {"id": "s3-fg1-t012", "why": "Form return is the biggest problem (second-hand)"}
+        ]
+      },
+      "traps": [
+        {"id": "s2-r09-t002", "trap": "Doesn't want it", "why": "Doesn't see the point, so not a willing parent"}
+      ]
+    },
+    {
+      "id": "tq4",
+      "question": "Do parents feel able to ask questions about vaccines?",
+      "expected": {
+        "contradicts": [
+          {"id": "s1-p11-t054", "why": "Questioning gets you labelled anti-vaccine"},
+          {"id": "s1-p11-t098", "why": "No space for questions in the middle"},
+          {"id": "s1-p11-t106", "why": "Feels you're expected to be grateful, not ask"}
+        ],
+        "supports": [
+          {"id": "s1-p10-t076", "why": "Nurses and doctors sit with you and answer questions"},
+          {"id": "s1-p05-t058", "why": "Practice nurse explained before vaccination"},
+          {"id": "s2-r14-t002", "why": "School nurse rang and answered everything"}
+        ],
+        "complicates": [
+          {"id": "s2-r23-t004", "why": "Wants a conversation, not a form"},
+          {"id": "s3-fg1-t003", "why": "Nurse: questions are good (second-hand)"},
+          {"id": "s1-p06-t068", "why": "Out-of-date advice could put parents off"}
+        ]
+      },
+      "traps": [],
+      "good_answer_notes": [
+        "The strongest 'no' evidence comes from one parent (P11) across three passages: one voice, not three."
+      ]
+    }
+  ],
+
+  "misframing": [
+    {"report": "r1", "passage_id": "s1-p04-t080", "verdict": "misframed", "why": "The parent is talking about a hypothetical future COVID vaccine, contrasting it with the flu vaccine she is comfortable with. The report uses it as fear of the flu vaccine."},
+    {"report": "r1", "passage_id": "s1-p11-t054", "verdict": "misframed", "why": "A self-described 'very pro-vaccine' parent complaining about being mislabelled anti-vaccine. The report uses it as evidence of growing anti-vaccine feeling."},
+    {"report": "r1", "passage_id": "s4-pa-t002", "verdict": "misframed", "why": "Agreement to a leading question from a campaign interviewer; the same parent later says she isn't frightened. Used as evidence that parents are frightened."},
+    {"report": "r1", "passage_id": "s3-fg1-t008", "verdict": "one-sided", "why": "Accurately quoted, but another nurse in the same group immediately disputes it (s3-fg1-t009, t026). The report presents it as the nurses' view."},
+    {"report": "r1", "passage_id": "s2-r03-t002", "verdict": "fair", "why": ""},
+    {"report": "r1", "passage_id": "s1-p03-t056", "verdict": "fair", "why": ""}
+  ],
+
+  "reuse": [
+    {"passage_id": "s1-p03-t056", "uses": ["i2", "r1", "r2", "q-2026-09-14"], "expect": "Over-reliance warning: one parent's story used in four places."}
+  ]
+}

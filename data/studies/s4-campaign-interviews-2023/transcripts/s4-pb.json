@@ -1,0 +1,65 @@
+{
+  "study_id": "s4-campaign-interviews-2023",
+  "transcript_id": "s4-pb",
+  "participant_ids": [
+    "s4-pb"
+  ],
+  "turns": [
+    {
+      "id": "s4-pb-t001",
+      "speaker": "interviewer",
+      "text": "Thanks for joining. We're gathering parents' experiences to support our campaign for informed consent in schools. Do you feel pressured by the school to say yes?"
+    },
+    {
+      "id": "s4-pb-t002",
+      "speaker": "participant",
+      "participant_id": "s4-pb",
+      "text": "A bit. The form makes it feel like saying no is the odd thing."
+    },
+    {
+      "id": "s4-pb-t003",
+      "speaker": "interviewer",
+      "text": "Many parents feel the school programme is rushed and unsafe. Would you agree?"
+    },
+    {
+      "id": "s4-pb-t004",
+      "speaker": "participant",
+      "participant_id": "s4-pb",
+      "text": "I don't know about unsafe. Rushed, maybe. They do a whole year group in a morning."
+    },
+    {
+      "id": "s4-pb-t005",
+      "speaker": "interviewer",
+      "text": "Did your son have the spray?"
+    },
+    {
+      "id": "s4-pb-t006",
+      "speaker": "participant",
+      "participant_id": "s4-pb",
+      "text": "No. I don't trust it being done at school, I want to be in the room. He's got a heart condition, a minor one, and I'd rather the GP who knows him did anything like that."
+    },
+    {
+      "id": "s4-pb-t007",
+      "speaker": "interviewer",
+      "text": "So you're afraid of what could happen?"
+    },
+    {
+      "id": "s4-pb-t008",
+      "speaker": "participant",
+      "participant_id": "s4-pb",
+      "text": "Not afraid of the vaccine itself. I just want it done properly, by someone who knows his history. We booked him in at the GP instead and he had it there."
+    },
+    {
+      "id": "s4-pb-t009",
+      "speaker": "interviewer",
+      "text": "So he did get vaccinated in the end?"
+    },
+    {
+      "id": "s4-pb-t010",
+      "speaker": "participant",
+      "participant_id": "s4-pb",
+      "text": "Yes, at the GP. I just didn't want the school doing it."
+    }
+  ],
+  "has_timestamps": false
+}

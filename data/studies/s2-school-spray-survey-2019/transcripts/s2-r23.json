@@ -1,0 +1,32 @@
+{
+  "study_id": "s2-school-spray-survey-2019",
+  "transcript_id": "s2-r23",
+  "participant_ids": [
+    "s2-r23"
+  ],
+  "turns": [
+    {
+      "id": "s2-r23-t001",
+      "speaker": "interviewer",
+      "text": "Did your child have the flu nasal spray at school this year? Why or why not?"
+    },
+    {
+      "id": "s2-r23-t002",
+      "speaker": "participant",
+      "participant_id": "s2-r23",
+      "text": "No. My eldest had a nosebleed after it two years ago, probably nothing to do with it, but I said no this time to be safe."
+    },
+    {
+      "id": "s2-r23-t003",
+      "speaker": "interviewer",
+      "text": "Is there anything that worries you about the school flu programme?"
+    },
+    {
+      "id": "s2-r23-t004",
+      "speaker": "participant",
+      "participant_id": "s2-r23",
+      "text": "I'd like to talk to someone rather than fill in a form."
+    }
+  ],
+  "has_timestamps": false
+}

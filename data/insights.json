@@ -1,0 +1,68 @@
+{
+  "_note": "INVENTED TEST DATA. Researcher-written insights that cite passages. Authors are fictional. Each citation records the exact excerpt used and the claim it was used to support ('framing').",
+  "insights": [
+    {
+      "id": "i1",
+      "title": "Parents treat the NHS as the trusted source and steer clear of parent forums",
+      "summary": "When parents want information about flu or the vaccine, they go to the NHS website, their GP or a nurse. Several say they actively avoid parent forums and Facebook groups.",
+      "author": "Priya Shah (fictional)",
+      "date": "2021-02-10",
+      "citations": [
+        {"passage_id": "s1-p07-t026", "excerpt": "I'm fully confident in the information that will be on there and that things will be accurate.", "framing": "Parents trust NHS information"},
+        {"passage_id": "s1-p03-t052", "excerpt": "I stay very clear of mummy blogs and mummy websites and forums.", "framing": "Parents avoid parent forums"},
+        {"passage_id": "s1-p11-t046", "excerpt": "So I would never go anywhere like that", "framing": "Parents avoid Facebook groups for health information"},
+        {"passage_id": "s1-p07-t036", "excerpt": "if the GP, If the NHS are telling me that this is a vaccine that they advise my child to have, then I'm pretty much okay with that.", "framing": "A GP or NHS recommendation is enough for parents"}
+      ]
+    },
+    {
+      "id": "i2",
+      "title": "Willing parents are let down by supply and admin",
+      "summary": "Parents who wanted the vaccine were held up by shortages, letters sent before stock arrived, and scheduling. Delays, not reluctance, explain several missed vaccinations.",
+      "author": "Priya Shah (fictional)",
+      "date": "2021-02-12",
+      "citations": [
+        {"passage_id": "s1-p02-t042", "excerpt": "it was a bit frustrated by the fact that they sent the letter when they hadn't got the vaccine.", "framing": "Letters arrive before the vaccine does"},
+        {"passage_id": "s1-p03-t056", "excerpt": "So actually, I really did have to fight for it.", "framing": "Keen parents have to fight to get the vaccine"},
+        {"passage_id": "s1-p11-t050", "excerpt": "they said that they had a shortage", "framing": "Shortages delay vaccination"},
+        {"passage_id": "s1-p10-t064", "excerpt": "It was really just a logistics thing", "framing": "Logistics, not reluctance, causes missed vaccinations"}
+      ]
+    },
+    {
+      "id": "i3",
+      "title": "Parents who ask questions feel treated as anti-vaccine",
+      "summary": "A pro-vaccine parent describes being treated as anti-vaccine when she asks questions. Out-of-date allergy advice could also put parents off.",
+      "author": "Tom Ellis (fictional)",
+      "date": "2021-03-04",
+      "citations": [
+        {"passage_id": "s1-p11-t054", "excerpt": "They automatically assume you're an anti-vaxer", "framing": "Questioning parents are labelled anti-vaccine"},
+        {"passage_id": "s1-p11-t098", "excerpt": "You can't kind of have questions in in the middle.", "framing": "There is no space for questions between pro and anti"},
+        {"passage_id": "s1-p06-t068", "excerpt": "it would quite easily put you off", "framing": "Out-of-date advice could put parents off vaccinating"}
+      ]
+    },
+    {
+      "id": "i4",
+      "title": "Gelatine and unclear alternatives cause avoidable refusals",
+      "summary": "Some faith and vegetarian families decline the nasal spray because it contains pork gelatine, and did not know an injection was available.",
+      "author": "Tom Ellis (fictional)",
+      "date": "2022-05-18",
+      "citations": [
+        {"passage_id": "s2-r03-t002", "excerpt": "Nobody told us there was an injection instead until after the school day had gone.", "framing": "Families are not told about the injection alternative"},
+        {"passage_id": "s2-r18-t002", "excerpt": "I'd have taken the injection but didn't know you could ask for it.", "framing": "Families would accept the injection if they knew"},
+        {"passage_id": "s3-fg1-t031", "excerpt": "Half the gelatine refusals would be injections if parents knew.", "framing": "Nurses believe many gelatine refusals are avoidable"}
+      ]
+    },
+    {
+      "id": "i5",
+      "title": "Unreturned consent forms, not refusals, are the main reason children miss the school spray",
+      "summary": "Nurses and parents both describe forms lost in book bags or returned late. Nurses who phone non-responders find most simply forgot.",
+      "author": "Tom Ellis (fictional)",
+      "date": "2022-05-20",
+      "citations": [
+        {"passage_id": "s3-fg1-t012", "excerpt": "The consent form return is our biggest problem, not refusals.", "framing": "Form return is the main problem"},
+        {"passage_id": "s3-fg1-t011", "excerpt": "Nine times out of ten it's \"oh I meant to sign that\".", "framing": "Most non-responders simply forgot"},
+        {"passage_id": "s2-r05-t002", "excerpt": "The consent form never made it out of his bag", "framing": "Forms get lost in book bags"},
+        {"passage_id": "s2-r11-t002", "excerpt": "the form just came back too late", "framing": "Forms come back too late"}
+      ]
+    }
+  ]
+}

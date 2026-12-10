@@ -1,0 +1,435 @@
+{
+  "study_id": "s1-flu-parents-2020",
+  "transcript_id": "s1-p07",
+  "participant_ids": [
+    "s1-p07"
+  ],
+  "source_file": "studies/study 1/data/Participant 07.docx",
+  "has_timestamps": false,
+  "consent_turns_removed": 10,
+  "turns": [
+    {
+      "id": "s1-p07-t001",
+      "speaker": "interviewer",
+      "text": "All right, so that's that way. So we can go ahead and get started here. So you have one child. Is that right or one child in the age group?"
+    },
+    {
+      "id": "s1-p07-t002",
+      "speaker": "participant",
+      "text": "That’s right, one child.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t003",
+      "speaker": "interviewer",
+      "text": "Can you tell me a little bit about them. What's their name? How old are they? All that, all that good stuff."
+    },
+    {
+      "id": "s1-p07-t004",
+      "speaker": "participant",
+      "text": "He's a little boy called [Child], he is four and a bit now, due to start school in September. He was very premature and so that's something that we take into account when we're thinking about things like his health, but he hasn’t got any lasting effects from that.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t005",
+      "speaker": "interviewer",
+      "text": "Okay, yeah. And how's he doing, he hasn't he hadn't started reception yet, right? So he's been home through all this?"
+    },
+    {
+      "id": "s1-p07-t006",
+      "speaker": "participant",
+      "text": "Yeah, thats right.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t007",
+      "speaker": "interviewer",
+      "text": "Uh huh. Oh, nice. Yeah. How has he been enjoying having everyone at home most of the time now?"
+    },
+    {
+      "id": "s1-p07-t008",
+      "speaker": "participant",
+      "text": "It's been interesting. He's coped quite well with it to be, to be fair. But he was able to go back to his nursery three weeks ago and he's absolutely loving being amongst some of his peers. With him being an only child. It's a bit boring for him to be home with us all the time.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t009",
+      "speaker": "interviewer",
+      "text": "Yeah, that social interaction with kids his age, I'm sure that's that's very important. I think a lot of the time for for young children, it's almost harder for the parents to adapt to the change than it is for the children."
+    },
+    {
+      "id": "s1-p07-t010",
+      "speaker": "participant",
+      "text": "Mhm",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t011",
+      "speaker": "interviewer",
+      "text": "So can you tell me a little bit about what you know about the flu? Sort of your first impressions when you hear the word flu, any symptoms, kind of, what do you think of when you hear the word flu?"
+    },
+    {
+      "id": "s1-p07-t012",
+      "speaker": "participant",
+      "text": "And well I think flu is quite a, quite severe illness really. And I believe I've only had proper flu once. I think the word flu gets bandied around quite light heartedly sometimes when to me, proper flu is it, is a is, an illness that brings coughing, trouble breathing, kind of cold symptoms, but my experience of it was basically a week of being really, really ill. So like I say that was only once in my life. It's, it's, it's something serious and it obviously can have potential complications like pneumonia. So it's not something that I would take lightly. personally",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t013",
+      "speaker": "interviewer",
+      "text": "Yeah. So do you worry about [Child] getting the flu or is it something that you think is mostly a concern for adults, or can you give me a sense for that?"
+    },
+    {
+      "id": "s1-p07-t014",
+      "speaker": "participant",
+      "text": "Um, I don't know whether I i would say I worry about him getting it. And I think it's probably unlikely that he's gonna get it. It is a is a seasonal thing every year, isn't it. So there is always the potential.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t015",
+      "speaker": "interviewer",
+      "text": "Yeah, sure. So it sounds like what you're saying is, like, it's not something you are actively worrying about but its not something that, you know, you would ever want him to have."
+    },
+    {
+      "id": "s1-p07-t016",
+      "speaker": "participant",
+      "text": "Mhm, yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t017",
+      "speaker": "interviewer",
+      "text": "So can you explain to me what do you think getting sick with the flu is like specifically for children like what, what would you expect to see if your son was getting the flu?"
+    },
+    {
+      "id": "s1-p07-t018",
+      "speaker": "participant",
+      "text": "I'm not, I'm not really sure whether I have an expectation of that. I assume he would present with usual cough or cold kind of symptoms, but be very ill with that for a.. Well not very ill, but more than a normal cold if that makes any sense. I don't particularly know anything really about how flu would affect a child versus how it would affect an adult. But again, like I said with with him being very premature, he was born at 29 weeks gestation, and he had chronic lung disease due to ventilation and and obviously lung immaturity. And so anything like that, although we don't believe he has any lasting complications from that, there is that little bit of that at the back of me mind going \"Well, I wouldn't really want him to get something that's going to be heavy on the chest\". [Inaudible]... even if [Inaudible]... speak well...[Inaudible].",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t019",
+      "speaker": "interviewer",
+      "text": "Yeah that makes sense why, you know, even if there's no lasting effects I can see why you wouldn't you know you wouldn't be wanting to take any chances with it."
+    },
+    {
+      "id": "s1-p07-t020",
+      "speaker": "participant",
+      "text": "Yeah, I think it's just something that kind of in the back of my mind really",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t021",
+      "speaker": "interviewer",
+      "text": "Yeah. So do you know anyone whose child has gotten sick with the flu, maybe like any of his friends or, you know, people that you know with children who might be around his age?"
+    },
+    {
+      "id": "s1-p07-t022",
+      "speaker": "participant",
+      "text": "No, I don't think I do, to be honest.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t023",
+      "speaker": "interviewer",
+      "text": "Yeah. So when you want to learn about a sickness, like the flu, where would you go to get that information"
+    },
+    {
+      "id": "s1-p07-t024",
+      "speaker": "participant",
+      "text": "The NHS website.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t025",
+      "speaker": "interviewer",
+      "text": "The NHS website. Are there any others that you use, or is it just straight to the NHS?"
+    },
+    {
+      "id": "s1-p07-t026",
+      "speaker": "participant",
+      "text": "Just straight to the NHS. Its just, I'm fully confident in the information that will be on there and that things will be accurate. I mean, you can you can troll around the internet and find all sorts of stuff. You know, if I'm, if I'm looking for something like that. I've got to go to something that I'm sure is a trusted source.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t027",
+      "speaker": "interviewer",
+      "text": "Yeah sure that that makes sense to me. Have you ever talked to [Child]'s GP about the flu or any like medical professional at all?"
+    },
+    {
+      "id": "s1-p07-t028",
+      "speaker": "participant",
+      "text": "No, I don't think I have. No.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t029",
+      "speaker": "interviewer",
+      "text": "Okay. So my next few questions are to help me learn my your thoughts around the flu vaccine and kind of whether or not it's something that would be beneficial for your child. So what do you think the benefits of the flu vaccine are?"
+    },
+    {
+      "id": "s1-p07-t030",
+      "speaker": "participant",
+      "text": "Ah well, it, it just, it just removes some of the risk of him getting ill. I mean, obviously I am aware that that strains of flu are many and varied and that they change every year and that the flu vaccine is only going to be efffective against a percentage of those. It, it just removes some of the risk of him getting really quite ill. Bit of a no brainer for me.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t031",
+      "speaker": "interviewer",
+      "text": "Yeah, absolutely. No, that does sound like a benefit. So I guess when you think about the benefits you thinking, mostly about the benefit to his health. Like, do you see any sort of other benefits or is it just straightforward. You know, he's not going to get sick, so he's going to be healthier."
+    },
+    {
+      "id": "s1-p07-t032",
+      "speaker": "participant",
+      "text": "Ah, I've probably never particularly thought much beyond that, really. I mean, that is that is my number one concern. I have, I don't really have an understanding of how things like herd immunity and reducing spread in the community can be beneficial and not beneficial to those who cant have it. Obviously I understand that thats significant with things like measles. So I assume there to be some kind of element of that with with the flu vaccine as well. But, to be perfectly honest, if you hadn't asked me the question I probably wouldn't look at it ;ole that.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t033",
+      "speaker": "interviewer",
+      "text": "Yeah, no, that's, that's great to know, you know, it's, I'm just trying to figure out sort of what the, what the most important parts are so it's good to know that. You know, it makes sense to me, you think flu is serious, get the vaccine, like you said, it's kind of a no brainer."
+    },
+    {
+      "id": "s1-p07-t034",
+      "speaker": "participant",
+      "text": "Yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t035",
+      "speaker": "interviewer",
+      "text": "So if you want to learn about a vaccine, like whether it, you know, whether it would be beneficial for your child, whether it's something he needs, something he doesn't need, where would you go to get that information?"
+    },
+    {
+      "id": "s1-p07-t036",
+      "speaker": "participant",
+      "text": "Um, I probably have an inherent trust of vaccinations and if, if the health community are advising me to have a vaccination for my child, then it's it's not it's not really something I'd look a great deal further into, I don't think. Um, if the GP, If the NHS are telling me that this is a vaccine that they advise my child to have, then I'm pretty much okay with that.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t037",
+      "speaker": "interviewer",
+      "text": "Yeah."
+    },
+    {
+      "id": "s1-p07-t038",
+      "speaker": "participant",
+      "text": "I don't think I've ever actively gone and looked at any more detail beyond that, to be honest.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t039",
+      "speaker": "interviewer",
+      "text": "Sure. So it sounds like what you're saying is it's just, you know, if a GP recommends it to you or if some other medical professional recommends it to you, that's kind of all the all the extra information you need to be worth it."
+    },
+    {
+      "id": "s1-p07-t040",
+      "speaker": "participant",
+      "text": "Yeah. For something to be on a on a childhood vaccination schedule, then that's gone through all kinds of levels of consideration and whether thats medical, whether thats ethical. All of those kinds of decisions, I think probably have been made by people with much more of an understanding of everything that I do. I'm lay when it comes to medicine. So I'm pretty happy to take their word for it, if that make sense.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t041",
+      "speaker": "interviewer",
+      "text": "Yeah no absolutely it just sort of trust. You know, trust the medical experts, essentially, is what it sounds like you're saying."
+    },
+    {
+      "id": "s1-p07-t042",
+      "speaker": "participant",
+      "text": "yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t043",
+      "speaker": "interviewer",
+      "text": "So sort of related to that. Do you think there are any downsides of having your child get the flu vaccine?"
+    },
+    {
+      "id": "s1-p07-t044",
+      "speaker": "participant",
+      "text": "No. No it's, it's a quick and painless thing then its over in a second. I wouldn't have expected him to have any after effects because of it and that’s whats happened, that’s whats bourne out. So no downside to it.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t045",
+      "speaker": "interviewer",
+      "text": "Sure. Um, so have you ever talked to a medical professional about the flu vaccine. Specifically, kind of, how did you... I guess what I'm trying to learn here is like how did you know that [Child] could get the flu vaccine? Was that a conversation you had with someone? did you, you know, get a letter? Did you find out online?"
+    },
+    {
+      "id": "s1-p07-t046",
+      "speaker": "participant",
+      "text": "It, we, I think, yeah, we had, we had a letter inviting him. Actually, this, this has made me think a bit more now because I did look into whether he could have it at a younger age. Um, sort of like the one to two year range. Yeah, kind of that range because of, because of the circumstances of birth and that was something that I did look into. So I did get in touch with his GP and asked whether that was possible. I think, I think it's only kind of children with with specific conditions and stuff like that that are eligible for that. And it turned out that he wasn't. So that that was a conversation that I had with... That would have been the GP, yeah. But as far as and when he was eligible and and I got the letter off that it was available for him. Then I didn't have any any conversation with anyone about that.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t047",
+      "speaker": "interviewer",
+      "text": "Yeah. So, once you decided to have him vaccinated for the flu this year. Can you walk me through the process of what it was like. You know, to get the vaccination. Was it very simple, you just phone the GP, you had an appointment, you brought him in? Or was it, you know, a little more complicated than that?"
+    },
+    {
+      "id": "s1-p07-t048",
+      "speaker": "participant",
+      "text": "No, it was, it was, it was absolutely straightforward. Got the notification through the post and gave them a call, booked an appointment, went in and then showed up for it. The nurse was, the nurse out our practice is lovely and and it was just a very quick and simple, couple of drops up the nose and he was done, got to the end of it and everything was hunky dory.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t049",
+      "speaker": "interviewer",
+      "text": "Yeah, that sounds about as easy as it can get. So how important was it to you, you know, when you got that letter that said he can get this vaccine. How important was it to that he get it? Was it something that you were like picking up the phone, I'm going to ring them right now and get this appointment? Or was it something you were more like well you know if the opportunity arises will do it?"
+    },
+    {
+      "id": "s1-p07-t050",
+      "speaker": "participant",
+      "text": "Ah I think I probably arranged the appointment that day.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t051",
+      "speaker": "interviewer",
+      "text": "Yeah?"
+    },
+    {
+      "id": "s1-p07-t052",
+      "speaker": "participant",
+      "text": "Yeah, more or less straight away. Yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t053",
+      "speaker": "interviewer",
+      "text": "Yeah. So it sounds like I'm just sort of based on everything that you said, I'm just trying to make sure I'm understanding you correctly, it sounds like you know you have faith in vaccination and in medical professionals. So you're, that faith kind of motivates you to seek out that protection, whenever possible, is that, does that sound accurate to you?"
+    },
+    {
+      "id": "s1-p07-t054",
+      "speaker": "participant",
+      "text": "Yeah, yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t055",
+      "speaker": "interviewer",
+      "text": "So I do have a few other questions that you've sort of already spoken to, you've been pretty clear, but we'll just kind of go through them in case you have anything to add about them. So has has [Child] received any other vaccinations, like the childhood ones?"
+    },
+    {
+      "id": "s1-p07-t056",
+      "speaker": "participant",
+      "text": "Yeah, yeah he's fully up to date with all of that.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t057",
+      "speaker": "interviewer",
+      "text": "Yeah. And how did you decide for that he would have those vaccinations? Or do you feel like it even was a decision?"
+    },
+    {
+      "id": "s1-p07-t058",
+      "speaker": "participant",
+      "text": "Uhm I, for me it wasn't really a decision I needed to make. It was, it was a foregone conclusion. And for me, and I did check in with what his dad thought, what is that thought at the time, and he was on the same page, so that was, was just not, not yet, not, not really a decision.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t059",
+      "speaker": "interviewer",
+      "text": "Yeah, just, you know, it's recommended. It's the thing kind of that you're supposed to do. So you just sort of do it."
+    },
+    {
+      "id": "s1-p07-t060",
+      "speaker": "participant",
+      "text": "Yeah. Yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t061",
+      "speaker": "interviewer",
+      "text": "Have you personally had the flu vaccine this year?"
+    },
+    {
+      "id": "s1-p07-t062",
+      "speaker": "participant",
+      "text": "Yes, I have. I've paid for the vaccine for quite a few years now, and my other half gets it free, because of his previous medical history. So it's something that that we've kind of done and I kind of shoehorn him to get on with it, get cracking. It, actually me, me getting the vaccine this year was more upseting for [Child] than him getting his own",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t063",
+      "speaker": "interviewer",
+      "text": "Oh yeah? In what way was that?"
+    },
+    {
+      "id": "s1-p07-t064",
+      "speaker": "participant",
+      "text": "Well, yeah, we were, we were sitting there in, I think I got it done at the local Tesco. I was sitting there and he was, he was on my knee and he saw the needle coming towards my arm, and it really, really scared him. Like \"wow! Dont worry, they're sticking it in me not you!\"",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t065",
+      "speaker": "interviewer",
+      "text": "Well, it's nice that he was, he was looking out for you didn't, didn't want anybody getting any injections that day. So he when he was vaccinated, he had the nasal spray, Is that right?"
+    },
+    {
+      "id": "s1-p07-t066",
+      "speaker": "participant",
+      "text": "Yeah",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t067",
+      "speaker": "interviewer",
+      "text": "So do you think that him having a nasal spray. Like, do you think it would have been kind of a more difficult experience for you and for him if he had needed to get an injection or do you think, you know, what do you think had the setting been a little different?"
+    },
+    {
+      "id": "s1-p07-t068",
+      "speaker": "participant",
+      "text": "Ah I think, I think he would still get freaked out, a bit freaked out more than he did with the nasal spray but that would have been very quickly. And again, that wouldn't stop me, yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t069",
+      "speaker": "interviewer",
+      "text": "Yeah. Yeah. So yeah, so I can imagine that as a parent, when your child needs an injection. You know you it's unpleasant for them, of course, but you sort of know that now in 20 minutes. They're going to be fine. They will have forgotten about this whole situation."
+    },
+    {
+      "id": "s1-p07-t070",
+      "speaker": "participant",
+      "text": "Right, right. Yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t071",
+      "speaker": "interviewer",
+      "text": "Yeah, but that's nice that you had the nasal spray so that you could sort of avoid that whole, that whole episode. So that's all the questions that I have. So kind of what I like to close with is just asking, is there anything else. That you'd like to say about the flu or the flu vaccine or vaccination in general just anything that I didn't ask that you were hoping you could speak to"
+    },
+    {
+      "id": "s1-p07-t072",
+      "speaker": "participant",
+      "text": "And I don't think so. I mean, the possibly, the only other relevant bit of information really is that my mum's a nurse. So I've grown up around hospitals and around, you know, that. And so I think that is quite a big part in my thinking about how much trust in, in the institutions and that's the only other thing, right.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t073",
+      "speaker": "interviewer",
+      "text": "Yeah, no, that's interesting. So you think just because you've been, you know, sort of, since since you were young exposed to kind of people who people who had faith in medicine, you know, as a nurse, of course. She of course has faith in medicine."
+    },
+    {
+      "id": "s1-p07-t074",
+      "speaker": "participant",
+      "text": "Yeah.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t075",
+      "speaker": "interviewer",
+      "text": "So you think that it was sort of something that it was the environment you grew up in that sort of instilled those values and you?"
+    },
+    {
+      "id": "s1-p07-t076",
+      "speaker": "participant",
+      "text": "Yeah, yeah, that's how it said i think that's that's probably the reason that it. It wasn't even a decision to make is that that's, that's what I know. That's what I brought up with that and I've never had any reason, despite being through some interesting medical situations. I've never had any reason to lose that bit of faith.",
+      "participant_id": "s1-p07"
+    },
+    {
+      "id": "s1-p07-t077",
+      "speaker": "interviewer",
+      "text": "Yeah, absolutely. Let's that that is good to know that provide some context. So thank you. Um, so unless there's anything else that you wanted to talk about. I'm going to go ahead and stop the recording now."
+    }
+  ]
+}

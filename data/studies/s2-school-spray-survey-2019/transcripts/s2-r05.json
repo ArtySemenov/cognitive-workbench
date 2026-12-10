@@ -1,0 +1,32 @@
+{
+  "study_id": "s2-school-spray-survey-2019",
+  "transcript_id": "s2-r05",
+  "participant_ids": [
+    "s2-r05"
+  ],
+  "turns": [
+    {
+      "id": "s2-r05-t001",
+      "speaker": "interviewer",
+      "text": "Did your child have the flu nasal spray at school this year? Why or why not?"
+    },
+    {
+      "id": "s2-r05-t002",
+      "speaker": "participant",
+      "participant_id": "s2-r05",
+      "text": "Missed it. The consent form never made it out of his bag, I found it in January screwed up with a banana."
+    },
+    {
+      "id": "s2-r05-t003",
+      "speaker": "interviewer",
+      "text": "Is there anything that worries you about the school flu programme?"
+    },
+    {
+      "id": "s2-r05-t004",
+      "speaker": "participant",
+      "participant_id": "s2-r05",
+      "text": "Oh yes, I'm terrified. Of the state of his school bag. Seriously though no worries, just send it by email."
+    }
+  ],
+  "has_timestamps": false
+}

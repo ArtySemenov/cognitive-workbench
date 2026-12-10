@@ -1,0 +1,36 @@
+{
+  "_note": "INVENTED TEST DATA. Reports that cite passages and insights. Report r1 deliberately misframes some quotes; see answer-key.json. The data itself does not say which uses are misframed, so the system has to find them.",
+  "reports": [
+    {
+      "id": "r1",
+      "title": "Winter Ready: why parents hold back on the children's flu vaccine",
+      "author": "Insights team (fictional)",
+      "date": "2023-11-20",
+      "published": "Public website (fictional URL: https://example.org/winter-ready-2023)",
+      "summary": "Argues that fear of side effects and growing anti-vaccine feeling are holding parents back, and recommends a reassurance campaign.",
+      "cites_insights": ["i2", "i4"],
+      "citations": [
+        {"passage_id": "s1-p04-t080", "excerpt": "I might be more fearful, particularly with the kids", "framing": "Parents fear the long-term effects of the children's flu vaccine"},
+        {"passage_id": "s1-p11-t054", "excerpt": "you try and have a conversation with a medical professional and I find they instantly go \"Well you must be anti-vaccine.", "framing": "Anti-vaccine feeling is growing among parents"},
+        {"passage_id": "s4-pa-t002", "excerpt": "Yeah, I suppose so. You do worry, don't you.", "framing": "Parents are frightened of the nasal spray's side effects"},
+        {"passage_id": "s3-fg1-t008", "excerpt": "I'd say a lot of parents are scared of it now, honestly.", "framing": "School nurses report widespread fear among parents"},
+        {"passage_id": "s2-r03-t002", "excerpt": "The nasal spray contains pork gelatine and as a Muslim family we can't accept that.", "framing": "Gelatine leads some faith families to decline"},
+        {"passage_id": "s1-p03-t056", "excerpt": "So actually, I really did have to fight for it.", "framing": "Even keen parents struggle to get the vaccine"}
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Childhood flu programme: what parents told us, 2019–2021",
+      "author": "Insights team (fictional)",
+      "date": "2021-06-30",
+      "published": "Internal",
+      "summary": "Parents trust NHS advice and most want the vaccine; missed vaccinations are mainly down to supply and admin. A minority distrust delivery at school.",
+      "cites_insights": ["i1", "i2"],
+      "citations": [
+        {"passage_id": "s1-p03-t056", "excerpt": "I was very keen for her to get it.", "framing": "Parents are keen for their children to have the vaccine"},
+        {"passage_id": "s1-p07-t036", "excerpt": "I probably have an inherent trust of vaccinations", "framing": "Parents trust vaccination"},
+        {"passage_id": "s2-r02-t002", "excerpt": "They have vaccination programmes at school and I've never really trusted them that much.", "framing": "Some parents distrust school delivery and would rather be present"}
+      ]
+    }
+  ]
+}
